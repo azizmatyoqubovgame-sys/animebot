@@ -9,7 +9,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, ReplyKeyboardMarkup, KeyboardButton
 
-BOT_TOKEN = os.getenv("9151664871:AAHPDVh3ommohGMqYLUeFynw6KJbWrcRc5Y", "")
+BOT_TOKEN = os.getenv("9151664871:AAFfOScqLhxkTIaKPm_m4Dw9Kdex6m5YxYo", "")
 ADMIN_ID = int(os.getenv("6239550580", "0"))
 DATABASE_URL = os.getenv("postgresql://neondb_owner:npg_aVYANOmDp05c@ep-withered-bread-bejt7bou-pooler.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require", "")
 MAIN_CHANNEL = os.getenv("https://t.me/TarjimaAnimeUzKanal", "@Animelar_bazasi")
