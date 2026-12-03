@@ -9,11 +9,12 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, ReplyKeyboardMarkup, KeyboardButton
 
-BOT_TOKEN = os.getenv("9151664871:AAFfOScqLhxkTIaKPm_m4Dw9Kdex6m5YxYo", "")
-ADMIN_ID = int(os.getenv("6239550580", "0"))
-DATABASE_URL = os.getenv("postgresql://neondb_owner:npg_aVYANOmDp05c@ep-withered-bread-bejt7bou-pooler.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require", "")
-MAIN_CHANNEL = os.getenv("https://t.me/TarjimaAnimeUzKanal", "@Animelar_bazasi")
-DEV_USERNAME = os.getenv("@eennvvyyy1", "@admin")
+# --- O'Z MA'LUMOTLARINGIZNI SHU YERGA YOZING ---
+BOT_TOKEN = "9151664871:AAFfOScqLhxkTIaKPm_m4Dw9Kdex6m5YxYo"
+ADMIN_ID = 6239550580
+DATABASE_URL = "postgresql://animebot_u007_user:7kSxix4LzWlIk6YMucAlFpfrIwkCQnJ2@dpg-dc8s8o3l550s73f2o8k0-a/animebot_u007"
+MAIN_CHANNEL = "@TarjimaAnimeUzKanal"
+DEV_USERNAME = "@eennvvyyy1"
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN)
