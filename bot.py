@@ -9,8 +9,8 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, ReplyKeyboardMarkup, KeyboardButton
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+BOT_TOKEN = os.getenv("9151664871:AAHPDVh3ommohGMqYLUeFynw6KJbWrcRc5Y", "")
+ADMIN_ID = int(os.getenv("6239550580", "0"))
 DATABASE_URL = os.getenv("DATABASE_URL", "")
 MAIN_CHANNEL = os.getenv("MAIN_CHANNEL", "@Animelar_bazasi")
 DEV_USERNAME = os.getenv("DEV_USERNAME", "@admin")
